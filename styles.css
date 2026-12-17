@@ -59,12 +59,14 @@ a {
 .brand {
   display: inline-flex;
   align-items: center;
+  align-self: flex-start;
+  margin-top: 6px;
 }
 
 .brand-logo {
   display: block;
   width: auto;
-  height: 88px;
+  height: 70px;
 }
 
 .navigation {
@@ -333,7 +335,7 @@ h3 {
   }
 
   .brand-logo {
-    height: 60px;
+    height: 50px;
   }
 
   .navigation {
