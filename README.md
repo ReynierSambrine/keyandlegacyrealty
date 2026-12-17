@@ -11,3 +11,7 @@ propiedad para mostrarla en el hero.
 
 Abre `index.html` en un navegador o sirve la carpeta con cualquier servidor
 estático.
+
+El selector de la esquina superior derecha permite cambiar entre español
+(predeterminado), inglés e italiano. Las traducciones están en `translations.js`;
+el texto original en español se mantiene en `index.html`.
