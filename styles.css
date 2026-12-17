@@ -40,7 +40,7 @@ a {
   background-image:
     linear-gradient(90deg, rgb(8 23 25 / 68%) 0%, rgb(8 23 25 / 40%) 45%, rgb(8 23 25 / 8%) 100%),
     linear-gradient(0deg, rgb(8 23 25 / 36%), transparent 25%),
-    url("assets/port1.jpg");
+    url("assets/port1.1.avif");
   background-position: center;
   background-size: cover;
 }
@@ -299,6 +299,16 @@ h3 {
   line-height: 1.8;
 }
 
+.section-alt {
+  background: #ebe8de;
+}
+
+.section-note {
+  margin: 24px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
 .site-footer {
   display: flex;
   min-height: 75px;
@@ -334,7 +344,7 @@ h3 {
     background-image:
       linear-gradient(90deg, rgb(8 23 25 / 68%) 0%, rgb(8 23 25 / 35%) 100%),
       linear-gradient(0deg, rgb(8 23 25 / 38%), transparent 30%),
-      url("assets/port1.jpg");
+      url("assets/port1.1.avif");
     background-position: 55% center;
   }
 
@@ -357,13 +367,17 @@ h3 {
     gap: 0;
   }
 
-  .navigation a:not(.nav-contact) {
-    display: none;
+  .navigation {
+    gap: 14px;
+    font-size: 10px;
   }
 
   .nav-contact {
-    padding-left: 15px;
-    font-size: 11px;
+    padding-left: 14px;
+  }
+
+  .brand-name {
+    display: none;
   }
 
   .hero-content {
