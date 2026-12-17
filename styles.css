@@ -59,38 +59,12 @@ a {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
 }
 
-.brand-mark {
-  display: grid;
-  width: 43px;
-  height: 43px;
-  place-items: center;
-  border: 1px solid var(--gold);
-  color: white;
-  font-family: var(--serif);
-  font-size: 15px;
-  letter-spacing: -1px;
-}
-
-.brand-mark span {
-  color: var(--gold);
-}
-
-.brand-name {
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 1.65px;
-}
-
-.brand-name small {
+.brand-logo {
   display: block;
-  margin-top: 5px;
-  color: rgb(255 255 255 / 70%);
-  font-size: 8px;
-  font-weight: 400;
-  letter-spacing: 3.6px;
+  width: auto;
+  height: 88px;
 }
 
 .navigation {
@@ -358,9 +332,8 @@ h3 {
     height: 78px;
   }
 
-  .brand-mark {
-    width: 38px;
-    height: 38px;
+  .brand-logo {
+    height: 60px;
   }
 
   .navigation {
@@ -374,10 +347,6 @@ h3 {
 
   .nav-contact {
     padding-left: 14px;
-  }
-
-  .brand-name {
-    display: none;
   }
 
   .hero-content {
