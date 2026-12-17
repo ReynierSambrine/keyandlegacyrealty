@@ -91,9 +91,9 @@ a {
 
 .language-switcher select {
   max-width: 100px;
-  padding: 7px 4px;
+  padding: 8px 12px;
   border: 1px solid rgb(255 255 255 / 55%);
-  border-radius: 2px;
+  border-radius: 999px;
   color: white;
   background: #10262a;
   font: inherit;
