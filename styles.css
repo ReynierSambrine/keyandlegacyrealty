@@ -66,14 +66,16 @@ a {
 .brand-logo {
   display: block;
   width: auto;
-  height: 70px;
+  height: 80px;
 }
 
 .navigation {
   display: flex;
   align-items: center;
   gap: clamp(24px, 4vw, 58px);
-  font-size: 12px;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
 }
 
 .navigation a,
@@ -335,20 +337,23 @@ h3 {
   }
 
   .brand-logo {
-    height: 50px;
+    height: 58px;
   }
 
   .navigation {
-    gap: 0;
+    min-width: 0;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 2px 8px;
+    font-size: 11px;
   }
 
-  .navigation {
-    gap: 14px;
-    font-size: 10px;
+  .navigation a {
+    white-space: nowrap;
   }
 
   .nav-contact {
-    padding-left: 14px;
+    padding: 3px 0 3px 8px;
   }
 
   .hero-content {
