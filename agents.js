@@ -1,5 +1,13 @@
 // Add agent profiles here using the fields documented in README.md.
-const agentProfiles = [];
+const agentProfiles = [
+  {
+    name: "Reynier Sambrine",
+    role: "Broker Associate",
+    photo: "assets/reynier-sambrine.jpg",
+    phone: "(239) 600-0525",
+    email: "sambrinereynier@gmail.com"
+  }
+];
 
 const agentGrid = document.querySelector(".agent-grid");
 const agentTemplate = document.querySelector("#agent-card-template");
