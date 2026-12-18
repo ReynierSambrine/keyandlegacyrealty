@@ -101,6 +101,19 @@
         <p class="eyebrow eyebrow-dark"><span></span> <span data-i18n="agentsEyebrow">AGENTES</span></p>
         <h2 id="agents-title" data-i18n="agentsTitle">Conoce a nuestros agentes.</h2>
         <p class="section-note" data-i18n="agentsNote">Próximamente: nuestro equipo.</p>
+        <div class="agent-grid"></div>
+        <template id="agent-card-template">
+          <article class="agent-card">
+            <img class="agent-photo" loading="lazy" width="600" height="700" />
+            <div class="agent-details">
+              <h3 class="agent-name"></h3>
+              <p class="agent-role"></p>
+              <a class="agent-phone"></a>
+              <a class="agent-email"></a>
+              <a class="agent-website" target="_blank" rel="noopener noreferrer" data-i18n="agentWebsite">Visita mi sitio web</a>
+            </div>
+          </article>
+        </template>
       </section>
 
       <section class="intro section-alt" id="contact" aria-labelledby="contact-title">
@@ -116,6 +129,7 @@
       <span data-i18n="footerTagline">Un hogar para cada capítulo.</span>
       <a href="mailto:hola@keyandlegacyrealty.com"><span data-i18n="footerContact">Hablemos</span> <span aria-hidden="true">↗</span></a>
     </footer>
+    <script src="agents.js"></script>
     <script src="translations.js"></script>
   </body>
 </html>

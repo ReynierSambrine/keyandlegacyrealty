@@ -1,0 +1,34 @@
+// Add agent profiles here using the fields documented in README.md.
+const agentProfiles = [];
+
+const agentGrid = document.querySelector(".agent-grid");
+const agentTemplate = document.querySelector("#agent-card-template");
+
+agentProfiles.forEach((agent) => {
+  const card = agentTemplate.content.cloneNode(true);
+  const photo = card.querySelector(".agent-photo");
+  const phone = card.querySelector(".agent-phone");
+  const email = card.querySelector(".agent-email");
+  const website = card.querySelector(".agent-website");
+
+  photo.src = agent.photo;
+  photo.alt = agent.name;
+  card.querySelector(".agent-name").textContent = agent.name;
+  card.querySelector(".agent-role").textContent = agent.role;
+  phone.href = `tel:${agent.phone.replace(/[^\d+]/g, "")}`;
+  phone.textContent = agent.phone;
+  email.href = `mailto:${agent.email}`;
+  email.textContent = agent.email;
+
+  if (agent.website) {
+    website.href = agent.website;
+  } else {
+    website.remove();
+  }
+
+  agentGrid.append(card);
+});
+
+if (agentProfiles.length > 0) {
+  document.querySelector("#agents .section-note").hidden = true;
+}

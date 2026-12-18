@@ -15,3 +15,23 @@ estático.
 El selector de la esquina superior derecha permite cambiar entre español
 (predeterminado), inglés e italiano. Las traducciones están en `translations.js`;
 el texto original en español se mantiene en `index.html`.
+
+## Agentes
+
+Agrega las fotos a `assets/` y los perfiles al arreglo `agentProfiles` en
+`agents.js`. Por ejemplo:
+
+```js
+{
+  name: "Nombre del agente",
+  role: "Cargo",
+  photo: "assets/foto-del-agente.jpg",
+  phone: "+1 555 555 0100",
+  email: "agente@example.com",
+  website: "https://example.com"
+}
+```
+
+Separa los perfiles con comas. `website` es opcional; si se omite, no se muestra
+el botón. Mientras no haya perfiles se muestra el aviso de próximamente. El cargo
+se muestra tal como se escriba en los tres idiomas.
