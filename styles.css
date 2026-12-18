@@ -316,8 +316,8 @@ h3 {
 
 .agent-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
-  gap: 36px 28px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr));
+  gap: 32px 24px;
   margin-top: 40px;
 }
 
@@ -327,16 +327,18 @@ h3 {
 
 .agent-card {
   min-width: 0;
-  max-width: 280px;
+  max-width: 200px;
   color: #171717;
 }
 
 .agent-photo {
   display: block;
   width: 100%;
-  aspect-ratio: 6 / 7;
+  height: auto;
+  aspect-ratio: 10 / 9;
   border-radius: 10px;
   object-fit: cover;
+  object-position: center 65%;
   background: #e9e5db;
 }
 
@@ -378,7 +380,7 @@ h3 {
   min-height: 46px;
   align-items: center;
   margin-top: 17px;
-  padding: 0 23px;
+  padding: 0 12px;
   border-radius: 999px;
   color: #fff;
   background: #171717;
@@ -549,6 +551,11 @@ h3 {
     padding-left: 0;
     border-top: 1px solid #d9d8d0;
     border-left: 0;
+  }
+
+  .agent-grid {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 145px), 1fr));
+    gap: 28px 20px;
   }
 
   h3 {
