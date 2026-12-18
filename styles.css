@@ -314,6 +314,88 @@ h3 {
   font-size: 13px;
 }
 
+.agent-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 36px 28px;
+  margin-top: 40px;
+}
+
+.agent-grid:empty {
+  display: none;
+}
+
+.agent-card {
+  min-width: 0;
+  max-width: 380px;
+  color: #171717;
+}
+
+.agent-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 6 / 7;
+  border-radius: 10px;
+  object-fit: cover;
+  background: #e9e5db;
+}
+
+.agent-details {
+  padding: 18px 0 0;
+}
+
+.agent-name {
+  margin: 0 0 5px;
+  font-family: var(--sans);
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.agent-role {
+  margin: 0 0 10px;
+  font-size: 15px;
+}
+
+.agent-phone,
+.agent-email {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin-top: 5px;
+  overflow-wrap: anywhere;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.agent-phone:hover,
+.agent-email:hover {
+  text-decoration: underline;
+}
+
+.agent-website {
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  margin-top: 17px;
+  padding: 0 23px;
+  border-radius: 999px;
+  color: #fff;
+  background: #171717;
+  font-size: 13px;
+  font-weight: 700;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.agent-website:hover {
+  color: #171717;
+  background: var(--gold);
+}
+
+.agent-card a:focus-visible {
+  outline: 2px solid #9a742d;
+  outline-offset: 3px;
+}
+
 .site-footer {
   display: flex;
   min-height: 75px;
