@@ -5,7 +5,8 @@ const agentProfiles = [
     role: "Broker Associate",
     photo: "assets/reynier-sambrine.jpg",
     phone: "(239) 600-0525",
-    email: "sambrinereynier@gmail.com"
+    email: "sambrinereynier@gmail.com",
+    website: "https://reyniersambrine.com"
   }
 ];
 
