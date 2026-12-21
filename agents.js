@@ -10,6 +10,10 @@ const agentProfiles = [
     name: "Reynier Sambrine",
     role: "Broker Associate",
     photo: "assets/reynier-sambrine.jpg",
+    photoSrcset: "assets/reynier-sambrine-200.jpg 200w, " +
+      "assets/reynier-sambrine-400.jpg 400w, " +
+      "assets/reynier-sambrine-600.jpg 600w, " +
+      "assets/reynier-sambrine-800.jpg 800w",
     phone: "(239) 600-0525",
     email: "sambrinereynier@gmail.com",
     website: "https://reyniersambrine.com"
@@ -27,6 +31,10 @@ agentProfiles.forEach((agent) => {
   const website = card.querySelector(".agent-website");
 
   if (agent.photo) {
+    if (agent.photoSrcset) {
+      photo.sizes = "200px";
+      photo.srcset = agent.photoSrcset;
+    }
     photo.src = agent.photo;
     photo.alt = agent.name;
   } else {

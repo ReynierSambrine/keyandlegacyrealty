@@ -36,3 +36,7 @@ Separa los perfiles con comas. `photo` es opcional; si se omite, se muestra un
 recuadro vacío hasta agregar una foto. `website` también es opcional; si se omite,
 no se muestra el botón. Mientras no haya perfiles se muestra el aviso de
 próximamente. El cargo se muestra tal como se escriba en los tres idiomas.
+
+Opcionalmente, `photoSrcset` permite indicar versiones de la misma foto para
+distintas resoluciones, por ejemplo `"assets/foto-200.jpg 200w, assets/foto-400.jpg 400w"`.
+Las tarjetas muestran las imágenes con un ancho máximo de 200 píxeles.
