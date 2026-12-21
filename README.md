@@ -16,6 +16,14 @@ El selector de la esquina superior derecha permite cambiar entre español
 (predeterminado), inglés e italiano. Las traducciones están en `translations.js`;
 el texto original en español se mantiene en `index.html`.
 
+## Calculadora de hipoteca
+
+La sección Herramientas calcula una estimación mensual de capital e intereses
+para una tasa fija, más impuestos y seguros anuales divididos entre 12, la cuota
+mensual de HOA y el PMI mensual indicado por el usuario. No calcula el PMI
+automáticamente ni incluye otros gastos de cierre o costos no especificados.
+Las pruebas de la calculadora se ejecutan con `node --test tests/mortgage.test.js`.
+
 ## Agentes
 
 Agrega las fotos a `assets/` y los perfiles al arreglo `agentProfiles` en

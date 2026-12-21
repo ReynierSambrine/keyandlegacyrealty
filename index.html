@@ -29,6 +29,7 @@
             <a href="#listings" data-i18n="navListings">Propiedades</a>
             <a href="#nosotros" data-i18n="navAbout">Conócenos</a>
             <a href="#agents" data-i18n="navAgents">Agentes</a>
+            <a href="#tools" data-i18n="navTools">Herramientas</a>
             <a class="nav-contact" href="#contact"><span data-i18n="navContact">Contacto</span> <span aria-hidden="true">↗</span></a>
           </nav>
           <div class="language-switcher">
@@ -116,6 +117,82 @@
         </template>
       </section>
 
+      <section class="intro section-alt" id="tools" aria-labelledby="tools-title">
+        <p class="eyebrow eyebrow-dark"><span></span> <span data-i18n="toolsEyebrow">HERRAMIENTAS</span></p>
+        <h2 id="tools-title" data-i18n="toolsTitle">Calculadora de hipoteca.</h2>
+        <p class="mortgage-intro" data-i18n="mortgageIntro">Explora una estimación de tu pago mensual.</p>
+        <div class="mortgage-layout">
+          <form id="mortgage-form" class="mortgage-form">
+            <label for="purchase-price" data-i18n="purchasePrice">Precio de compra</label>
+            <div class="money-field"><span aria-hidden="true">$</span><input id="purchase-price" name="price" type="number" min="1" max="1000000000" step="any" value="429000" required /></div>
+
+            <div class="mortgage-fields">
+              <div>
+                <label for="down-payment" data-i18n="downPayment">Pago inicial</label>
+                <div class="money-field"><span aria-hidden="true">$</span><input id="down-payment" name="down" type="number" min="0" max="1000000000" step="any" value="85800" required /></div>
+              </div>
+              <div>
+                <label for="down-percent" data-i18n="downPercent">Porcentaje (%)</label>
+                <input id="down-percent" name="percent" type="number" min="0" max="100" step="any" value="20" required />
+              </div>
+            </div>
+
+            <fieldset class="mortgage-term">
+              <legend data-i18n="loanTerm">Plazo del préstamo</legend>
+              <div class="term-options">
+                <label><input type="radio" name="term" value="15" /><span data-i18n="years15">15 años</span></label>
+                <label><input type="radio" name="term" value="20" /><span data-i18n="years20">20 años</span></label>
+                <label><input type="radio" name="term" value="30" checked /><span data-i18n="years30">30 años</span></label>
+              </div>
+            </fieldset>
+
+            <label for="interest-rate" data-i18n="interestRate">Tasa de interés anual (%)</label>
+            <input id="interest-rate" name="rate" type="number" min="0" max="100" step="any" value="5" required />
+
+            <details class="mortgage-optional" open>
+              <summary data-i18n="optionalCosts">Opcional: impuestos, seguros y HOA</summary>
+              <div class="optional-fields">
+                <label for="property-taxes" data-i18n="annualTaxes">Impuestos anuales de propiedad</label>
+                <div class="money-field"><span aria-hidden="true">$</span><input id="property-taxes" name="taxes" type="number" min="0" max="1000000000" step="any" value="0" /></div>
+                <label for="hazard-insurance" data-i18n="annualInsurance">Seguro anual de propiedad</label>
+                <div class="money-field"><span aria-hidden="true">$</span><input id="hazard-insurance" name="insurance" type="number" min="0" max="1000000000" step="any" value="0" /></div>
+                <label for="hoa-dues" data-i18n="monthlyHoa">Cuota mensual de HOA</label>
+                <div class="money-field"><span aria-hidden="true">$</span><input id="hoa-dues" name="hoa" type="number" min="0" max="1000000000" step="any" value="0" /></div>
+                <label for="mortgage-insurance" data-i18n="monthlyPmi">Seguro hipotecario mensual (PMI)</label>
+                <div class="money-field"><span aria-hidden="true">$</span><input id="mortgage-insurance" name="pmi" type="number" min="0" max="1000000000" step="any" value="0" /></div>
+              </div>
+            </details>
+
+            <div class="mortgage-actions">
+              <button type="reset" data-i18n="resetForm">Restablecer</button>
+              <button type="submit" data-i18n="calculate">Calcular</button>
+            </div>
+            <span id="down-error" hidden data-i18n="downError">El pago inicial no puede superar el precio de compra.</span>
+          </form>
+
+          <div class="mortgage-result" aria-live="polite" aria-atomic="true">
+            <h3 data-i18n="breakdownTitle">Desglose del pago mensual</h3>
+            <div class="mortgage-result-content">
+              <div class="payment-chart">
+                <div class="chart-center">
+                  <span data-i18n="estimatedPayment">Pago mensual estimado</span>
+                  <strong id="monthly-total">$0.00</strong>
+                </div>
+              </div>
+              <dl class="payment-breakdown">
+                <div><dt><span class="payment-dot taxes"></span><span data-i18n="taxesLabel">Impuestos de propiedad</span></dt><dd id="result-taxes">$0.00</dd></div>
+                <div><dt><span class="payment-dot hoa"></span><span data-i18n="hoaLabel">Cuota de HOA</span></dt><dd id="result-hoa">$0.00</dd></div>
+                <div><dt><span class="payment-dot pmi"></span><span data-i18n="pmiLabel">Seguro hipotecario (PMI)</span></dt><dd id="result-pmi">$0.00</dd></div>
+                <div><dt><span class="payment-dot insurance"></span><span data-i18n="insuranceLabel">Seguro de propiedad</span></dt><dd id="result-insurance">$0.00</dd></div>
+                <div><dt><span class="payment-dot principal"></span><span data-i18n="principalLabel">Capital e intereses</span></dt><dd id="result-principal">$0.00</dd></div>
+                <div class="breakdown-total"><dt data-i18n="totalPayment">Pago mensual total</dt><dd id="result-total">$0.00</dd></div>
+              </dl>
+            </div>
+            <p class="mortgage-disclaimer" data-i18n="mortgageDisclaimer">Estimación informativa, no una oferta de préstamo. Los costos reales pueden variar. El PMI solo se incluye si lo introduces.</p>
+          </div>
+        </div>
+      </section>
+
       <section class="intro section-alt" id="contact" aria-labelledby="contact-title">
         <p class="eyebrow eyebrow-dark"><span></span> <span data-i18n="contactEyebrow">CONTACTO</span></p>
         <h2 id="contact-title" data-i18n="contactTitle">Hablemos.</h2>
@@ -131,5 +208,6 @@
     </footer>
     <script src="agents.js"></script>
     <script src="translations.js"></script>
+    <script src="mortgage.js"></script>
   </body>
 </html>
