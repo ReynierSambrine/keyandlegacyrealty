@@ -1,6 +1,12 @@
 // Add agent profiles here using the fields documented in README.md.
 const agentProfiles = [
   {
+    name: "Lisandra Figueroa",
+    role: "Broker",
+    phone: "(239) 200-7005",
+    email: "lisandrafigueroa1@gmail.com"
+  },
+  {
     name: "Reynier Sambrine",
     role: "Broker Associate",
     photo: "assets/reynier-sambrine.jpg",
@@ -20,8 +26,15 @@ agentProfiles.forEach((agent) => {
   const email = card.querySelector(".agent-email");
   const website = card.querySelector(".agent-website");
 
-  photo.src = agent.photo;
-  photo.alt = agent.name;
+  if (agent.photo) {
+    photo.src = agent.photo;
+    photo.alt = agent.name;
+  } else {
+    const placeholder = document.createElement("div");
+    placeholder.className = "agent-photo";
+    placeholder.setAttribute("aria-hidden", "true");
+    photo.replaceWith(placeholder);
+  }
   card.querySelector(".agent-name").textContent = agent.name;
   card.querySelector(".agent-role").textContent = agent.role;
   phone.href = `tel:${agent.phone.replace(/[^\d+]/g, "")}`;

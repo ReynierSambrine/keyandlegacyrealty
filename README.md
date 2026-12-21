@@ -32,6 +32,7 @@ Agrega las fotos a `assets/` y los perfiles al arreglo `agentProfiles` en
 }
 ```
 
-Separa los perfiles con comas. `website` es opcional; si se omite, no se muestra
-el botón. Mientras no haya perfiles se muestra el aviso de próximamente. El cargo
-se muestra tal como se escriba en los tres idiomas.
+Separa los perfiles con comas. `photo` es opcional; si se omite, se muestra un
+recuadro vacío hasta agregar una foto. `website` también es opcional; si se omite,
+no se muestra el botón. Mientras no haya perfiles se muestra el aviso de
+próximamente. El cargo se muestra tal como se escriba en los tres idiomas.
