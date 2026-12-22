@@ -38,6 +38,13 @@ const agentProfiles = [
     photo: "assets/dailyn-benitez.jpg",
     phone: "(239) 316-6570",
     email: "dailynrealestate@gmail.com"
+  },
+  {
+    name: "Neylis Falcon",
+    role: "Sales Associate",
+    photo: "assets/neylis-falcon.jpg",
+    phone: "(786) 812-6544",
+    email: "falconneylis1999@gmail.com"
   }
 ];
 
