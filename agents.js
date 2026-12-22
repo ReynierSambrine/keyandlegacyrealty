@@ -98,6 +98,7 @@ const agentProfiles = [
   {
     name: "Britney Martinez",
     role: "Sales Associate",
+    photo: "assets/britney-martinez.png",
     phone: "(239) 296-6045",
     email: "britneyemg@gmail.com"
   }
