@@ -3,6 +3,7 @@ const agentProfiles = [
   {
     name: "Lisandra Figueroa",
     role: "Broker",
+    photo: "assets/lisandra-figueroa.jpg",
     phone: "(239) 200-7005",
     email: "lisandrafigueroa1@gmail.com"
   },
