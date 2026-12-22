@@ -84,6 +84,7 @@ const agentProfiles = [
   {
     name: "Yunaisis Boyé",
     role: "Sales Associate",
+    photo: "assets/yunaisis-boye.jpg",
     phone: "(239) 200-5389",
     email: "yunaisis0207@gmail.com"
   }
