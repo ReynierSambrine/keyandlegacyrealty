@@ -26,21 +26,21 @@ const agentProfiles = [
     email: "mariafernandasellsflorida@gmail.com"
   },
   {
-    name: "Camila Sanchez",
+    name: "Camila Sánchez",
     role: "Sales Associate",
     photo: "assets/camila-sanchez.jpg",
     phone: "(443) 522-3313",
     email: "camilasp.realestate@gmail.com"
   },
   {
-    name: "Dailyn Benitez",
+    name: "Dailyn Benítez",
     role: "Sales Associate",
     photo: "assets/dailyn-benitez.jpg",
     phone: "(239) 316-6570",
     email: "dailynrealestate@gmail.com"
   },
   {
-    name: "Neylis Falcon",
+    name: "Neylis Falcón",
     role: "Sales Associate",
     photo: "assets/neylis-falcon.jpg",
     phone: "(786) 812-6544",
@@ -96,7 +96,7 @@ const agentProfiles = [
     email: "claudiagarcia.realtor25@gmail.com"
   },
   {
-    name: "Britney Martinez",
+    name: "Britney Martínez",
     role: "Sales Associate",
     photo: "assets/britney-martinez.png",
     phone: "(239) 296-6045",
