@@ -24,6 +24,13 @@ const agentProfiles = [
     photo: "assets/maria-fernanda-arvelo.jpg",
     phone: "(786) 786-4145",
     email: "mariafernandasellsflorida@gmail.com"
+  },
+  {
+    name: "Camila Sanchez",
+    role: "Sales Associate",
+    photo: "assets/camila-sanchez.jpg",
+    phone: "(443) 522-3313",
+    email: "camilasp.realestate@gmail.com"
   }
 ];
 
