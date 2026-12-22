@@ -31,6 +31,13 @@ const agentProfiles = [
     photo: "assets/camila-sanchez.jpg",
     phone: "(443) 522-3313",
     email: "camilasp.realestate@gmail.com"
+  },
+  {
+    name: "Dailyn Benitez",
+    role: "Sales Associate",
+    photo: "assets/dailyn-benitez.jpg",
+    phone: "(239) 316-6570",
+    email: "dailynrealestate@gmail.com"
   }
 ];
 
