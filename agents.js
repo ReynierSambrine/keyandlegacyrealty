@@ -80,6 +80,12 @@ const agentProfiles = [
     photo: "assets/lazara-zaldivar.jpg",
     phone: "(786) 716-3580",
     email: "lazara.realtorfl@gmail.com"
+  },
+  {
+    name: "Yunaisis Boyé",
+    role: "Sales Associate",
+    phone: "(239) 200-5389",
+    email: "yunaisis0207@gmail.com"
   }
 ];
 
