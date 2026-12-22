@@ -94,6 +94,12 @@ const agentProfiles = [
     photo: "assets/claudia-garcia.jpg",
     phone: "(305) 790-4998",
     email: "claudiagarcia.realtor25@gmail.com"
+  },
+  {
+    name: "Britney Martinez",
+    role: "Sales Associate",
+    phone: "(239) 296-6045",
+    email: "britneyemg@gmail.com"
   }
 ];
 
