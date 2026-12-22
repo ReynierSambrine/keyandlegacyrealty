@@ -87,6 +87,13 @@ const agentProfiles = [
     photo: "assets/yunaisis-boye.jpg",
     phone: "(239) 200-5389",
     email: "yunaisis0207@gmail.com"
+  },
+  {
+    name: "Claudia García",
+    role: "Sales Associate",
+    photo: "assets/claudia-garcia.jpg",
+    phone: "(305) 790-4998",
+    email: "claudiagarcia.realtor25@gmail.com"
   }
 ];
 
