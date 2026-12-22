@@ -52,6 +52,13 @@ const agentProfiles = [
     photo: "assets/geidy-acosta.jpg",
     phone: "(502) 975-8800",
     email: "geidyrivero87@icloud.com"
+  },
+  {
+    name: "Yanelys Gómez",
+    role: "Sales Associate",
+    photo: "assets/yanelys-gomez.png",
+    phone: "(239) 300-3690",
+    email: "lizgomezagent@gmail.com"
   }
 ];
 
