@@ -17,6 +17,13 @@ const agentProfiles = [
     phone: "(239) 600-0525",
     email: "sambrinereynier@gmail.com",
     website: "https://reyniersambrine.com"
+  },
+  {
+    name: "Maria Fernanda Arvelo",
+    role: "Sales Associate",
+    photo: "assets/maria-fernanda-arvelo.jpg",
+    phone: "(786) 786-4145",
+    email: "mariafernandasellsflorida@gmail.com"
   }
 ];
 
