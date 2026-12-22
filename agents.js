@@ -66,6 +66,13 @@ const agentProfiles = [
     photo: "assets/adilu-viera.jpg",
     phone: "(305) 733-0097",
     email: "adiluvierarealtor@gmail.com"
+  },
+  {
+    name: "Melisa Santana",
+    role: "Sales Associate",
+    photo: "assets/melisa-santana.jpg",
+    phone: "(305) 494-8451",
+    email: "melisasantana1998@gmail.com"
   }
 ];
 
