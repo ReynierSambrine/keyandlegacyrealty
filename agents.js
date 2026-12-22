@@ -73,6 +73,13 @@ const agentProfiles = [
     photo: "assets/melisa-santana.jpg",
     phone: "(305) 494-8451",
     email: "melisasantana1998@gmail.com"
+  },
+  {
+    name: "Lazara Zaldívar",
+    role: "Sales Associate",
+    photo: "assets/lazara-zaldivar.jpg",
+    phone: "(786) 716-3580",
+    email: "lazara.realtorfl@gmail.com"
   }
 ];
 
