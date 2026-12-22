@@ -19,6 +19,13 @@ const agentProfiles = [
     website: "https://reyniersambrine.com"
   },
   {
+    name: "Arianna Jorrin",
+    role: "Broker Associate",
+    photo: "assets/arianna-jorrin.jpg",
+    phone: "(239) 200-8996",
+    email: "arijorrin@gmail.com"
+  },
+  {
     name: "Maria Fernanda Arvelo",
     role: "Sales Associate",
     photo: "assets/maria-fernanda-arvelo.jpg",
