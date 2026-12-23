@@ -228,6 +228,13 @@ const agentProfiles = [
     photo: "assets/genesis-belalcazar.jpg",
     phone: "(407) 929-3919",
     email: "gen.mrealtor@gmail.com"
+  },
+  {
+    name: "Isaura Del Valle",
+    role: "Sales Associate",
+    photo: "assets/isaura-del-valle.jpg",
+    phone: "(239) 285-8877",
+    email: "isa.delvalle26@gmail.com"
   }
 ];
 
