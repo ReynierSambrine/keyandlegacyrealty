@@ -277,6 +277,13 @@ const agentProfiles = [
     photo: "assets/nayara-izquierdo.png",
     phone: "(941) 577-9010",
     email: "nayaranancyi@gmail.com"
+  },
+  {
+    name: "Nicole Ramos",
+    role: "Sales Associate",
+    photo: "assets/nicole-ramos.png",
+    phone: "(239) 470-9904",
+    email: "nikkioliva@aol.com"
   }
 ];
 
