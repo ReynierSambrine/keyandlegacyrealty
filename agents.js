@@ -361,6 +361,13 @@ const agentProfiles = [
     photo: "assets/yilian-almeida.png",
     phone: "(239) 285-5226",
     email: "yilianalmeidarealtor@gmail.com"
+  },
+  {
+    name: "Maribel Rodríguez",
+    role: "Sales Associate",
+    photo: "assets/maribel-rodriguez.jpg",
+    phone: "(239) 287-1153",
+    email: "maribel.sellsnaples@gmail.com"
   }
 ];
 
