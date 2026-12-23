@@ -179,6 +179,13 @@ const agentProfiles = [
     photo: "assets/dennys-duran.jpg",
     phone: "(239) 296-1985",
     email: "dennys26realtor@gmail.com"
+  },
+  {
+    name: "Danielle Blanco",
+    role: "Sales Associate",
+    photo: "assets/danielle-blanco.jpg",
+    phone: "(239) 821-6514",
+    email: "dblancorealtor@gmail.com"
   }
 ];
 
