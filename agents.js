@@ -200,6 +200,13 @@ const agentProfiles = [
     photo: "assets/eliany-hernandez.jpg",
     phone: "(239) 821-1028",
     email: "elianyhernandez97@yahoo.com"
+  },
+  {
+    name: "Erianny Del Río",
+    role: "Sales Associate",
+    photo: "assets/erianny-del-rio.jpg",
+    phone: "(239) 234-8399",
+    email: "eriannydelrio@gmail.com"
   }
 ];
 
