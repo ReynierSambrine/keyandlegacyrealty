@@ -242,6 +242,13 @@ const agentProfiles = [
     photo: "assets/jairo-jimenez.jpg",
     phone: "(239) 227-5156",
     email: "jairo@jairo.realtor"
+  },
+  {
+    name: "Jasmine Mendez",
+    role: "Sales Associate",
+    photo: "assets/jasmine-mendez.png",
+    phone: "(239) 381-0553",
+    email: "jasmendezrealtor@gmail.com"
   }
 ];
 
