@@ -249,6 +249,13 @@ const agentProfiles = [
     photo: "assets/jasmine-mendez.png",
     phone: "(239) 381-0553",
     email: "jasmendezrealtor@gmail.com"
+  },
+  {
+    name: "Julienne Millet",
+    role: "Sales Associate",
+    photo: "assets/julienne-millet.jpg",
+    phone: "(239) 238-3251",
+    email: "juliemilletrealtor@gmail.com"
   }
 ];
 
