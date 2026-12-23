@@ -284,6 +284,13 @@ const agentProfiles = [
     photo: "assets/nicole-ramos.png",
     phone: "(239) 470-9904",
     email: "nikkioliva@aol.com"
+  },
+  {
+    name: "Raquel Caballero",
+    role: "Sales Associate",
+    photo: "assets/raquel-caballero.jpg",
+    phone: "(561) 667-4903",
+    email: "raquel-caballero@live.com"
   }
 ];
 
