@@ -263,6 +263,13 @@ const agentProfiles = [
     photo: "assets/luz-zapata.jpg",
     phone: "(239) 944-1081",
     email: "aide410@hotmail.com"
+  },
+  {
+    name: "Miossotys Espinosa",
+    role: "Sales Associate",
+    photo: "assets/miossotys-espinosa.jpg",
+    phone: "(239) 293-7728",
+    email: "mioespinosa@earthlink.net"
   }
 ];
 
