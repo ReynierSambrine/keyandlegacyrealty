@@ -130,6 +130,13 @@ const agentProfiles = [
     photo: "assets/brian-garcia.png",
     phone: "(239) 986-0061",
     email: "briangarcia9205@gmail.com"
+  },
+  {
+    name: "Alondra Chávez",
+    role: "Sales Associate",
+    photo: "assets/alondra-chavez.jpg",
+    phone: "(239) 682-8552",
+    email: "chavezalondra02@gmail.com"
   }
 ];
 
