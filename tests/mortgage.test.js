@@ -54,6 +54,16 @@ function createCalculator() {
   });
   elements["#mortgage-form"].querySelectorAll = (selector) =>
     selector === 'input[type="number"]' ? Object.values(numericInputs) : termInputs;
+  elements["#mortgage-form"].querySelector = (selector) => {
+    if (selector === 'input[name="term"][value="30"]') {
+      return {
+        set checked(value) {
+          if (value) data.term = "30";
+        }
+      };
+    }
+    return null;
+  };
   class FormData {
     get(key) {
       return data[key];
@@ -97,7 +107,7 @@ test("supports a 40-year loan term while preserving the 30-year default", () => 
 
 test("reset clears all inputs, validation and calculated results", () => {
   const { elements, data, numericInputs, termInputs, trigger } = createCalculator();
-  Object.assign(data, { term: "40", taxes: "1200", insurance: "600", hoa: "100", pmi: "50" });
+  Object.assign(data, { price: "300000", down: "60000", percent: "20", rate: "5", term: "40", taxes: "1200", insurance: "600", hoa: "100", pmi: "50" });
   trigger("#mortgage-form", "submit");
   assert.notEqual(elements["#result-total"].textContent, "$0.00");
   elements["#down-payment"].value = "500000";
@@ -106,7 +116,7 @@ test("reset clears all inputs, validation and calculated results", () => {
 
   assert.equal(trigger("#mortgage-form", "reset"), true);
   for (const input of Object.values(numericInputs)) assert.equal(input.value, "0");
-  for (const input of termInputs) assert.equal(input.checked, false);
+  for (const input of termInputs) assert.equal(input.checked, input.value === "30");
   assert.equal(elements["#down-payment"].validationMessage, "");
   for (const result of ["principal", "taxes", "hoa", "pmi", "insurance", "total"]) {
     assert.equal(elements[`#result-${result}`].textContent, "$0.00");
@@ -114,7 +124,7 @@ test("reset clears all inputs, validation and calculated results", () => {
   assert.equal(elements["#monthly-total"].textContent, "$0.00");
   assert.equal(elements[".payment-chart"].style.background, "#d9d8d0");
 
-  Object.assign(data, { price: "120000", down: "0", rate: "0", term: "20" });
+  Object.assign(data, { price: "180000", down: "0", rate: "0" });
   trigger("#mortgage-form", "submit");
   assert.equal(elements["#result-total"].textContent, "$500.00");
 });

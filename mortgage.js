@@ -40,8 +40,7 @@ function calculateMortgage() {
   const loan = Number(data.get("price")) - Number(data.get("down"));
   const rate = Number(data.get("rate")) / 100 / 12;
   const months = Number(data.get("term")) * 12;
-  const principal = months === 0 ? 0 :
-    rate === 0 ? loan / months : loan * rate / -Math.expm1(-months * Math.log1p(rate));
+  const principal = rate === 0 ? loan / months : loan * rate / -Math.expm1(-months * Math.log1p(rate));
   return {
     taxes: roundTo(Number(data.get("taxes")) / 12, 2),
     hoa: roundTo(Number(data.get("hoa")), 2),
@@ -87,7 +86,7 @@ mortgageForm.addEventListener("submit", (event) => {
 mortgageForm.addEventListener("reset", (event) => {
   event.preventDefault();
   mortgageForm.querySelectorAll('input[type="number"]').forEach((input) => { input.value = "0"; });
-  mortgageForm.querySelectorAll('input[type="radio"]').forEach((input) => { input.checked = false; });
+  mortgageForm.querySelector('input[name="term"][value="30"]').checked = true;
   validateDownPayment();
   mortgageResult = calculateMortgage();
   renderMortgage();

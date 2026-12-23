@@ -22,8 +22,8 @@ La sección Herramientas calcula una estimación mensual de capital e intereses
 para una tasa fija, más impuestos y seguros anuales divididos entre 12, la cuota
 mensual de HOA y el PMI mensual indicado por el usuario. No calcula el PMI
 automáticamente ni incluye otros gastos de cierre o costos no especificados.
-El botón Restablecer pone todos los campos numéricos en cero, deselecciona el
-plazo y limpia el desglose del pago.
+El botón Restablecer pone todos los campos numéricos en cero, vuelve al plazo de
+30 años y limpia el desglose del pago.
 Las pruebas de la calculadora se ejecutan con `node --test tests/mortgage.test.js`.
 
 ## Agentes
