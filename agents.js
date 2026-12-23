@@ -347,6 +347,13 @@ const agentProfiles = [
     photo: "assets/yarisleydis-beaujardin.jpg",
     phone: "(239) 703-4985",
     email: "homeswithyari@gmail.com"
+  },
+  {
+    name: "Yenisleidy Calleiro",
+    role: "Sales Associate",
+    photo: "assets/yenisleidy-calleiro.png",
+    phone: "(239) 600-5947",
+    email: "yenicalleiro@yahoo.es"
   }
 ];
 
