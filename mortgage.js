@@ -83,12 +83,13 @@ mortgageForm.addEventListener("submit", (event) => {
   renderMortgage();
 });
 
-mortgageForm.addEventListener("reset", () => {
-  setTimeout(() => {
-    validateDownPayment();
-    mortgageResult = calculateMortgage();
-    renderMortgage();
-  }, 0);
+mortgageForm.addEventListener("reset", (event) => {
+  event.preventDefault();
+  mortgageForm.querySelectorAll('input[type="number"]').forEach((input) => { input.value = "0"; });
+  mortgageForm.querySelector('input[name="term"][value="30"]').checked = true;
+  validateDownPayment();
+  mortgageResult = calculateMortgage();
+  renderMortgage();
 });
 
 languageSelect.addEventListener("change", () => {
