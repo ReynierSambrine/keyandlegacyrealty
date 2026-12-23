@@ -186,6 +186,13 @@ const agentProfiles = [
     photo: "assets/danielle-blanco.jpg",
     phone: "(239) 821-6514",
     email: "dblancorealtor@gmail.com"
+  },
+  {
+    name: "Eliany Blanco",
+    role: "Sales Associate",
+    photo: "assets/eliany-blanco.jpg",
+    phone: "(239) 682-8483",
+    email: "blancoeliany@gmail.com"
   }
 ];
 
