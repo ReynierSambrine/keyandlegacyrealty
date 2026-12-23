@@ -305,6 +305,13 @@ const agentProfiles = [
     photo: "assets/rosaine-verdecia.png",
     phone: "(813) 381-8376",
     email: "verdeciarosaine@gmail.com"
+  },
+  {
+    name: "Sharon Quine",
+    role: "Sales Associate",
+    photo: "assets/sharon-quine.jpg",
+    phone: "(239) 910-3854",
+    email: "quinerealty@gmail.com"
   }
 ];
 
