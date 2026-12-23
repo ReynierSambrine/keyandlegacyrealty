@@ -42,7 +42,7 @@ function createCalculator() {
     document: { querySelector: (selector) => elements[selector] },
     FormData,
     Intl,
-    queueMicrotask
+    setTimeout
   });
   const trigger = (selector, event) => elements[selector].listeners[event]({ preventDefault() {} });
   return { elements, data, trigger };
@@ -57,6 +57,29 @@ test("calculates fixed-rate payments and optional monthly costs", () => {
   assert.equal(elements["#result-taxes"].textContent, "$100.00");
   assert.equal(elements["#result-insurance"].textContent, "$50.00");
   assert.equal(elements["#result-total"].textContent, "$1,253.33");
+});
+
+test("supports a 40-year loan term while preserving the 30-year default", () => {
+  const html = fs.readFileSync(path.join(__dirname, "../index.html"), "utf8");
+  assert.match(html, /name="term" value="30" checked/);
+  assert.match(html, /name="term" value="40"/);
+
+  const { elements, data, trigger } = createCalculator();
+  data.term = "40";
+  trigger("#mortgage-form", "submit");
+  assert.equal(elements["#result-principal"].textContent, "$1,654.90");
+});
+
+test("recalculates after the browser restores the form on reset", async () => {
+  const { elements, data, trigger } = createCalculator();
+  data.term = "40";
+  trigger("#mortgage-form", "submit");
+  assert.equal(elements["#result-total"].textContent, "$1,654.90");
+
+  trigger("#mortgage-form", "reset");
+  data.term = "30";
+  await new Promise((resolve) => setTimeout(resolve, 0));
+  assert.equal(elements["#result-total"].textContent, "$1,842.37");
 });
 
 test("synchronizes down payment and percentage and rejects overpayment", () => {

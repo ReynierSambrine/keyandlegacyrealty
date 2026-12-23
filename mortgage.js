@@ -84,11 +84,11 @@ mortgageForm.addEventListener("submit", (event) => {
 });
 
 mortgageForm.addEventListener("reset", () => {
-  queueMicrotask(() => {
+  setTimeout(() => {
     validateDownPayment();
     mortgageResult = calculateMortgage();
     renderMortgage();
-  });
+  }, 0);
 });
 
 languageSelect.addEventListener("change", () => {
