@@ -165,6 +165,13 @@ const agentProfiles = [
     photo: "assets/dairi-cardenas.jpg",
     phone: "(239) 296-6126",
     email: "dairicardenas0420@gmail.com"
+  },
+  {
+    name: "Daniela Santander",
+    role: "Sales Associate",
+    photo: "assets/daniela-santander.jpg",
+    phone: "(239) 980-8073",
+    email: "santander.flrealty@gmail.com"
   }
 ];
 
