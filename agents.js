@@ -109,6 +109,13 @@ const agentProfiles = [
     photo: "assets/britney-martinez.png",
     phone: "(239) 296-6045",
     email: "britneyemg@gmail.com"
+  },
+  {
+    name: "Yulianka Batista",
+    role: "Sales Associate",
+    photo: "assets/yulianka-batista.jpg",
+    phone: "(239) 228-9574",
+    email: "yulianka.batista3891@gmail.com"
   }
 ];
 
