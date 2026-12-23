@@ -30,11 +30,32 @@ function createCalculator() {
       reportValidity() { return !elements["#down-payment"].validationMessage; }
     };
   }
-  const data = { price: "429000", down: "85800", rate: "5", term: "30", taxes: "0", hoa: "0", pmi: "0", insurance: "0" };
+  const numericInputs = {
+    price: elements["#purchase-price"],
+    down: elements["#down-payment"],
+    percent: elements["#down-percent"],
+    rate: { value: "5" },
+    taxes: { value: "0" },
+    hoa: { value: "0" },
+    pmi: { value: "0" },
+    insurance: { value: "0" }
+  };
+  const termInputs = ["15", "20", "30", "40"].map((value) => ({ value, checked: value === "30" }));
+  const data = {};
+  for (const [name, input] of Object.entries(numericInputs)) {
+    Object.defineProperty(data, name, {
+      get: () => input.value,
+      set: (value) => { input.value = value; }
+    });
+  }
+  Object.defineProperty(data, "term", {
+    get: () => termInputs.find((input) => input.checked)?.value ?? null,
+    set: (value) => termInputs.forEach((input) => { input.checked = input.value === value; })
+  });
+  elements["#mortgage-form"].querySelectorAll = (selector) =>
+    selector === 'input[type="number"]' ? Object.values(numericInputs) : termInputs;
   class FormData {
     get(key) {
-      if (key === "price") return elements["#purchase-price"].value;
-      if (key === "down") return elements["#down-payment"].value;
       return data[key];
     }
   }
@@ -44,8 +65,12 @@ function createCalculator() {
     Intl,
     setTimeout
   });
-  const trigger = (selector, event) => elements[selector].listeners[event]({ preventDefault() {} });
-  return { elements, data, trigger };
+  const trigger = (selector, event) => {
+    let prevented = false;
+    elements[selector].listeners[event]({ preventDefault() { prevented = true; } });
+    return prevented;
+  };
+  return { elements, data, numericInputs, termInputs, trigger };
 }
 
 test("calculates fixed-rate payments and optional monthly costs", () => {
@@ -70,16 +95,28 @@ test("supports a 40-year loan term while preserving the 30-year default", () => 
   assert.equal(elements["#result-principal"].textContent, "$1,654.90");
 });
 
-test("recalculates after the browser restores the form on reset", async () => {
-  const { elements, data, trigger } = createCalculator();
-  data.term = "40";
+test("reset clears all inputs, validation and calculated results", () => {
+  const { elements, data, numericInputs, termInputs, trigger } = createCalculator();
+  Object.assign(data, { term: "40", taxes: "1200", insurance: "600", hoa: "100", pmi: "50" });
   trigger("#mortgage-form", "submit");
-  assert.equal(elements["#result-total"].textContent, "$1,654.90");
+  assert.notEqual(elements["#result-total"].textContent, "$0.00");
+  elements["#down-payment"].value = "500000";
+  trigger("#down-payment", "input");
+  assert.ok(elements["#down-payment"].validationMessage);
 
-  trigger("#mortgage-form", "reset");
-  data.term = "30";
-  await new Promise((resolve) => setTimeout(resolve, 0));
-  assert.equal(elements["#result-total"].textContent, "$1,842.37");
+  assert.equal(trigger("#mortgage-form", "reset"), true);
+  for (const input of Object.values(numericInputs)) assert.equal(input.value, "0");
+  for (const input of termInputs) assert.equal(input.checked, false);
+  assert.equal(elements["#down-payment"].validationMessage, "");
+  for (const result of ["principal", "taxes", "hoa", "pmi", "insurance", "total"]) {
+    assert.equal(elements[`#result-${result}`].textContent, "$0.00");
+  }
+  assert.equal(elements["#monthly-total"].textContent, "$0.00");
+  assert.equal(elements[".payment-chart"].style.background, "#d9d8d0");
+
+  Object.assign(data, { price: "120000", down: "0", rate: "0", term: "20" });
+  trigger("#mortgage-form", "submit");
+  assert.equal(elements["#result-total"].textContent, "$500.00");
 });
 
 test("synchronizes down payment and percentage and rejects overpayment", () => {
