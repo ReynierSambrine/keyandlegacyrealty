@@ -123,6 +123,13 @@ const agentProfiles = [
     photo: "assets/adriana-yanes.jpg",
     phone: "(786) 939-5597",
     email: "yanesaguilaradriana295@gmail.com"
+  },
+  {
+    name: "Brian García",
+    role: "Sales Associate",
+    photo: "assets/brian-garcia.png",
+    phone: "(239) 986-0061",
+    email: "briangarcia9205@gmail.com"
   }
 ];
 
