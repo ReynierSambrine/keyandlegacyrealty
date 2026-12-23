@@ -340,6 +340,13 @@ const agentProfiles = [
     photo: "assets/yarisel-acosta.jpg",
     phone: "(239) 529-0184",
     email: "reliableagent240@gmail.com"
+  },
+  {
+    name: "Yarisleydis Beaujardin",
+    role: "Sales Associate",
+    photo: "assets/yarisleydis-beaujardin.jpg",
+    phone: "(239) 703-4985",
+    email: "homeswithyari@gmail.com"
   }
 ];
 
