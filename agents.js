@@ -368,6 +368,13 @@ const agentProfiles = [
     photo: "assets/maribel-rodriguez.jpg",
     phone: "(239) 287-1153",
     email: "maribel.sellsnaples@gmail.com"
+  },
+  {
+    name: "Sunel Rodríguez",
+    role: "Sales Associate",
+    photo: "assets/sunel-rodriguez.jpg",
+    phone: "(239) 398-6690",
+    email: "sunelrodriguez04@gmail.com"
   }
 ];
 
