@@ -235,6 +235,13 @@ const agentProfiles = [
     photo: "assets/isaura-del-valle.jpg",
     phone: "(239) 285-8877",
     email: "isa.delvalle26@gmail.com"
+  },
+  {
+    name: "Jairo Jimenez",
+    role: "Sales Associate",
+    photo: "assets/jairo-jimenez.jpg",
+    phone: "(239) 227-5156",
+    email: "jairo@jairo.realtor"
   }
 ];
 
