@@ -193,6 +193,13 @@ const agentProfiles = [
     photo: "assets/eliany-blanco.jpg",
     phone: "(239) 682-8483",
     email: "blancoeliany@gmail.com"
+  },
+  {
+    name: "Eliany Hernandez",
+    role: "Sales Associate",
+    photo: "assets/eliany-hernandez.jpg",
+    phone: "(239) 821-1028",
+    email: "elianyhernandez97@yahoo.com"
   }
 ];
 
