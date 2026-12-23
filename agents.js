@@ -319,6 +319,13 @@ const agentProfiles = [
     photo: "assets/wendy-luis.jpg",
     phone: "(239) 451-9476",
     email: "wendymartinez9409@yahoo.com"
+  },
+  {
+    name: "Yamila Aguinaga",
+    role: "Sales Associate",
+    photo: "assets/yamila-aguinaga.png",
+    phone: "(786) 491-3203",
+    email: "yamilaaguinaga@kw.com"
   }
 ];
 
