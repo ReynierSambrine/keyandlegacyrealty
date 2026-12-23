@@ -24,7 +24,8 @@ const agentProfiles = [
     role: "Broker Associate",
     photo: "assets/arianna-jorrin.jpg",
     phone: "(239) 200-8996",
-    email: "arijorrin@gmail.com"
+    email: "arijorrin@gmail.com",
+    website: "https://ariannajorrinrealtor.com"
   },
   {
     name: "Maria Fernanda Arvelo",
