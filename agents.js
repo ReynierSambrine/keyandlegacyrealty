@@ -221,6 +221,13 @@ const agentProfiles = [
     photo: "assets/geisy-rodriguez.png",
     phone: "(786) 304-7825",
     email: "geisyrealestate@gmail.com"
+  },
+  {
+    name: "Genesis Belalcazar",
+    role: "Sales Associate",
+    photo: "assets/genesis-belalcazar.jpg",
+    phone: "(407) 929-3919",
+    email: "gen.mrealtor@gmail.com"
   }
 ];
 
