@@ -256,6 +256,13 @@ const agentProfiles = [
     photo: "assets/julienne-millet.jpg",
     phone: "(239) 238-3251",
     email: "juliemilletrealtor@gmail.com"
+  },
+  {
+    name: "Luz Zapata",
+    role: "Sales Associate",
+    photo: "assets/luz-zapata.jpg",
+    phone: "(239) 944-1081",
+    email: "aide410@hotmail.com"
   }
 ];
 
