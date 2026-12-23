@@ -214,6 +214,13 @@ const agentProfiles = [
     photo: "assets/danyara-estefano.jpg",
     phone: "(239) 920-3672",
     email: "danyaraestefano@icloud.com"
+  },
+  {
+    name: "Geisy Rodríguez",
+    role: "Sales Associate",
+    photo: "assets/geisy-rodriguez.png",
+    phone: "(786) 304-7825",
+    email: "geisyrealestate@gmail.com"
   }
 ];
 
