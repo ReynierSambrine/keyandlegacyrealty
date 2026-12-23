@@ -207,6 +207,13 @@ const agentProfiles = [
     photo: "assets/erianny-del-rio.jpg",
     phone: "(239) 234-8399",
     email: "eriannydelrio@gmail.com"
+  },
+  {
+    name: "Danyara Estefano",
+    role: "Sales Associate",
+    photo: "assets/danyara-estefano.jpg",
+    phone: "(239) 920-3672",
+    email: "danyaraestefano@icloud.com"
   }
 ];
 
