@@ -158,6 +158,13 @@ const agentProfiles = [
     photo: "assets/claudia-escalona.jpg",
     phone: "(813) 951-0348",
     email: "claudiaescalona51@gmail.com"
+  },
+  {
+    name: "Dairi Cárdenas",
+    role: "Sales Associate",
+    photo: "assets/dairi-cardenas.jpg",
+    phone: "(239) 296-6126",
+    email: "dairicardenas0420@gmail.com"
   }
 ];
 
