@@ -172,6 +172,13 @@ const agentProfiles = [
     photo: "assets/daniela-santander.jpg",
     phone: "(239) 980-8073",
     email: "santander.flrealty@gmail.com"
+  },
+  {
+    name: "Dennys Duran",
+    role: "Sales Associate",
+    photo: "assets/dennys-duran.jpg",
+    phone: "(239) 296-1985",
+    email: "dennys26realtor@gmail.com"
   }
 ];
 
