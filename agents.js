@@ -137,6 +137,13 @@ const agentProfiles = [
     photo: "assets/alondra-chavez.jpg",
     phone: "(239) 682-8552",
     email: "chavezalondra02@gmail.com"
+  },
+  {
+    name: "Ayli Medina",
+    role: "Sales Associate",
+    photo: "assets/ayli-medina.png",
+    phone: "(239) 919-9932",
+    email: "aylimedinahome@gmail.com"
   }
 ];
 
