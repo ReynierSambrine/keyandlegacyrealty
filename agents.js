@@ -116,6 +116,12 @@ const agentProfiles = [
     photo: "assets/yulianka-batista.jpg",
     phone: "(239) 228-9574",
     email: "yulianka.batista3891@gmail.com"
+  },
+  {
+    name: "Adriana Yanes",
+    role: "Sales Associate",
+    phone: "(786) 939-5597",
+    email: "yanesaguilaradriana295@gmail.com"
   }
 ];
 
