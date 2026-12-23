@@ -326,6 +326,13 @@ const agentProfiles = [
     photo: "assets/yamila-aguinaga.png",
     phone: "(786) 491-3203",
     email: "yamilaaguinaga@kw.com"
+  },
+  {
+    name: "Kilsi Jimenez",
+    role: "Sales Associate",
+    photo: "assets/kilsi-jimenez.jpg",
+    phone: "(862) 213-4643",
+    email: "kjkj3030@gmail.com"
   }
 ];
 
