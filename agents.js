@@ -291,6 +291,13 @@ const agentProfiles = [
     photo: "assets/raquel-caballero.jpg",
     phone: "(561) 667-4903",
     email: "raquel-caballero@live.com"
+  },
+  {
+    name: "Ronald García",
+    role: "Sales Associate",
+    photo: "assets/ronald-garcia.jpg",
+    phone: "(239) 315-0702",
+    email: "garcia.sales.rent@gmail.com"
   }
 ];
 
