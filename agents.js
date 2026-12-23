@@ -144,6 +144,13 @@ const agentProfiles = [
     photo: "assets/ayli-medina.png",
     phone: "(239) 919-9932",
     email: "aylimedinahome@gmail.com"
+  },
+  {
+    name: "Claudia Castano",
+    role: "Sales Associate",
+    photo: "assets/claudia-castano.jpg",
+    phone: "(239) 290-4862",
+    email: "claudiacv733@gmail.com"
   }
 ];
 
