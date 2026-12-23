@@ -354,6 +354,13 @@ const agentProfiles = [
     photo: "assets/yenisleidy-calleiro.png",
     phone: "(239) 600-5947",
     email: "yenicalleiro@yahoo.es"
+  },
+  {
+    name: "Yilian Almeida",
+    role: "Sales Associate",
+    photo: "assets/yilian-almeida.png",
+    phone: "(239) 285-5226",
+    email: "yilianalmeidarealtor@gmail.com"
   }
 ];
 
