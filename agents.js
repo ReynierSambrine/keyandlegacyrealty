@@ -270,6 +270,13 @@ const agentProfiles = [
     photo: "assets/miossotys-espinosa.jpg",
     phone: "(239) 293-7728",
     email: "mioespinosa@earthlink.net"
+  },
+  {
+    name: "Nayara Izquierdo",
+    role: "Sales Associate",
+    photo: "assets/nayara-izquierdo.png",
+    phone: "(941) 577-9010",
+    email: "nayaranancyi@gmail.com"
   }
 ];
 
