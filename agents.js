@@ -277,7 +277,8 @@ const agentProfiles = [
     role: "Sales Associate",
     photo: "assets/nayara-izquierdo.png",
     phone: "(941) 577-9010",
-    email: "nayaranancyi@gmail.com"
+    email: "nayaranancyi@gmail.com",
+    website: "https://nayarahomesfl.com"
   },
   {
     name: "Nicole Ramos",
