@@ -16,6 +16,14 @@ El selector de la esquina superior derecha permite cambiar entre español
 (predeterminado), inglés e italiano. Las traducciones están en `translations.js`;
 el texto original en español se mantiene en `index.html`.
 
+## Contacto
+
+Edita los datos en `contact.js`: teléfono, correo, dirección y las URL completas
+de Instagram, TikTok y Facebook. Los campos vacíos aparecen como pendientes.
+El correo actual se conserva del sitio existente. Al añadir la dirección se
+mostrará una vista de Google Maps que abre la ubicación en otra pestaña; no se
+carga ningún mapa mientras la dirección esté vacía.
+
 ## Calculadora de hipoteca
 
 La sección Herramientas calcula una estimación mensual de capital e intereses
