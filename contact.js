@@ -1,7 +1,7 @@
 const contact = {
   phone: "",
-  email: "hola@keyandlegacyrealty.com",
-  address: "",
+  email: "keyandlegacyrealty@gmail.com",
+  address: "3960 Radio Rd, Suite 107, Naples, FL 34104",
   instagram: "",
   tiktok: "",
   facebook: ""

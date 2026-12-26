@@ -22,13 +22,22 @@ function renderContact(overrides = {}) {
 }
 
 test("keeps unavailable details and map clearly pending", () => {
-  const elements = renderContact();
+  const elements = renderContact({ address: "" });
   assert.equal(elements["#contact-phone"].hidden, true);
   assert.equal(elements["#contact-phone-pending"].hidden, false);
-  assert.equal(elements["#contact-email"].href, "mailto:hola@keyandlegacyrealty.com");
+  assert.equal(elements["#contact-email"].href, "mailto:keyandlegacyrealty@gmail.com");
   assert.equal(elements["#contact-map-frame"].src, undefined);
   assert.equal(elements["#contact-map-link"].hidden, true);
   assert.equal(elements["#contact-instagram"].hidden, true);
+});
+
+test("shows the company address and links its map", () => {
+  const elements = renderContact();
+  const address = "3960 Radio Rd, Suite 107, Naples, FL 34104";
+  const query = encodeURIComponent(address);
+  assert.equal(elements["#contact-address"].textContent, address);
+  assert.equal(elements["#contact-map-frame"].src, `https://maps.google.com/maps?q=${query}&output=embed`);
+  assert.equal(elements["#contact-map-link"].href, `https://www.google.com/maps/search/?api=1&query=${query}`);
 });
 
 test("connects supplied contact details and encodes the address for both maps", () => {
