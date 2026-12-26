@@ -20,9 +20,9 @@ el texto original en español se mantiene en `index.html`.
 
 Edita los datos en `contact.js`: teléfono, correo, dirección y las URL completas
 de Instagram, TikTok y Facebook. Los campos vacíos aparecen como pendientes.
-El correo actual se conserva del sitio existente. Al añadir la dirección se
-mostrará una vista de Google Maps que abre la ubicación en otra pestaña; no se
-carga ningún mapa mientras la dirección esté vacía.
+El correo también aparece en los enlaces de `index.html`; actualízalos si cambia.
+La dirección muestra una vista de Google Maps que abre la ubicación en otra
+pestaña; no se carga ningún mapa mientras la dirección esté vacía.
 
 ## Calculadora de hipoteca
 
