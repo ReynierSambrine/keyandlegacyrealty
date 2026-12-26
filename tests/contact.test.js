@@ -29,6 +29,8 @@ test("keeps unavailable details and map clearly pending", () => {
   assert.equal(elements["#contact-map-frame"].src, undefined);
   assert.equal(elements["#contact-map-link"].hidden, true);
   assert.equal(elements["#contact-instagram"].hidden, true);
+  assert.equal(elements["#contact-tiktok"].href, "https://www.tiktok.com/@key.legacy.realty");
+  assert.equal(elements["#contact-tiktok"].hidden, false);
 });
 
 test("shows the company address and links its map", () => {
