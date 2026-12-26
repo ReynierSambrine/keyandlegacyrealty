@@ -65,6 +65,14 @@ const translations = {
     mortgageDisclaimer: "For illustration only, not a loan offer. Actual costs may vary. PMI is included only if entered.",
     contactEyebrow: "CONTACT",
     contactTitle: "Let's talk.",
+    contactPhone: "Phone",
+    contactEmail: "Email",
+    contactAddress: "Address",
+    contactPending: "Coming soon",
+    contactMapPending: "The map will be available when we add the address.",
+    contactMapTitle: "Map of the company address",
+    contactMapLink: "Open the address in Google Maps (opens in a new tab)",
+    contactSocial: "Follow us",
     footerTagline: "A home for every chapter.",
     footerContact: "Let's talk",
     pageTitle: "Key & Legacy Realty | Find your place",
@@ -136,6 +144,14 @@ const translations = {
     mortgageDisclaimer: "Stima indicativa, non un'offerta di prestito. I costi effettivi possono variare. Il PMI è incluso solo se inserito.",
     contactEyebrow: "CONTATTI",
     contactTitle: "Parliamone.",
+    contactPhone: "Telefono",
+    contactEmail: "Email",
+    contactAddress: "Indirizzo",
+    contactPending: "Prossimamente",
+    contactMapPending: "La mappa sarà disponibile quando aggiungeremo l'indirizzo.",
+    contactMapTitle: "Mappa dell'indirizzo dell'azienda",
+    contactMapLink: "Apri l'indirizzo su Google Maps (si apre in una nuova scheda)",
+    contactSocial: "Seguici",
     footerTagline: "Una casa per ogni capitolo.",
     footerContact: "Parliamone",
     pageTitle: "Key & Legacy Realty | Trova il tuo posto",
@@ -145,6 +161,7 @@ const translations = {
 
 const textElements = document.querySelectorAll("[data-i18n]");
 const ariaElements = document.querySelectorAll("[data-i18n-aria]");
+const titleElements = document.querySelectorAll("[data-i18n-title]");
 const description = document.querySelector('meta[name="description"]');
 const spanish = {
   pageTitle: document.title,
@@ -156,6 +173,9 @@ textElements.forEach((element) => {
 });
 ariaElements.forEach((element) => {
   spanish[element.dataset.i18nAria] = element.getAttribute("aria-label");
+});
+titleElements.forEach((element) => {
+  spanish[element.dataset.i18nTitle] = element.getAttribute("title");
 });
 translations.es = spanish;
 
@@ -171,5 +191,8 @@ document.querySelector("#language").addEventListener("change", (event) => {
   });
   ariaElements.forEach((element) => {
     element.setAttribute("aria-label", translation[element.dataset.i18nAria]);
+  });
+  titleElements.forEach((element) => {
+    element.setAttribute("title", translation[element.dataset.i18nTitle]);
   });
 });
