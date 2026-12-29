@@ -377,6 +377,13 @@ const agentProfiles = [
     photo: "assets/sunel-rodriguez.jpg",
     phone: "(239) 398-6690",
     email: "sunelrodriguez04@gmail.com"
+  },
+  {
+    name: "Maria Mejia",
+    role: "Sales Associate",
+    photo: "assets/maria-mejia.jpeg",
+    phone: "(239) 219-2739",
+    email: "lmejia@arbortracenaples.com"
   }
 ];
 
